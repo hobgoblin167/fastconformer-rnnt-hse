@@ -1,0 +1,11 @@
+*.nemo
+*.ckpt
+*.flac
+*.wav
+*.mp3
+*.log
+env/
+Speech/
+librispeech-smoke/
+results/
+__pycache__/

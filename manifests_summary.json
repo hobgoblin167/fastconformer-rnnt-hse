@@ -1,0 +1,42 @@
+{
+  "source_archive": "meeting_results.tar.gz",
+  "manifests": {
+    "train": {
+      "file": "train.jsonl",
+      "records": 1123,
+      "unique_utterance_ids": 1123,
+      "speaker_count": 10,
+      "duration_hours": 3.758925,
+      "duration_min_sec": 1.735,
+      "duration_max_sec": 16.655,
+      "duration_median_sec": 13.655,
+      "empty_transcripts": 0,
+      "source_sha256": "c7707a7130eb694bb0abd8ba53eb1e001ce50c044b9fddfd1d1b6d7bbe78d8f1",
+      "source_bytes": 371004,
+      "published_sha256": "420c5fa93c7de8fdc8f22805c75d99db3a55b2f6b24d21cc8cb6960b33a4b61e",
+      "published_bytes": 336191
+    },
+    "val": {
+      "file": "val.jsonl",
+      "records": 100,
+      "unique_utterance_ids": 100,
+      "speaker_count": 3,
+      "duration_hours": 0.205819,
+      "duration_min_sec": 1.75,
+      "duration_max_sec": 16.415,
+      "duration_median_sec": 6.6775,
+      "empty_transcripts": 0,
+      "source_sha256": "b33a3e1a8982fca5cb09b956dde73d5b20800f198acd2ca5c85780f02f0c81f1",
+      "source_bytes": 25034,
+      "published_sha256": "051d86ef6efbf4c57b7d40dfcf48dcbc4a87d1b4eb47b3477066d2e517bd1544",
+      "published_bytes": 21934
+    }
+  },
+  "train_val_utterance_overlap": 0,
+  "train_val_speaker_overlap": 0,
+  "note": "The original source JSONL files used absolute HPC audio paths. Published copies change only audio_filepath to a portable relative path under librispeech-smoke; transcript, duration and record order are unchanged. Source SHA256 and published SHA256 are separately recorded. Audio remains on HPC and was not re-read locally.",
+  "tensorboard_events_source_sha256": {
+    "events.out.tfevents.1798041896.cn-012.539608.0": "74316dbde7cc2b69b946fdff49810b30cb2185faff521ad202ae01e1be080e8a",
+    "events.out.tfevents.1798459639.cn-018.323850.0": "bc1b671ed4a4f1772a7fdabdc02e3e6e46034ad7fc9353c05aedb73097624f01"
+  }
+}
